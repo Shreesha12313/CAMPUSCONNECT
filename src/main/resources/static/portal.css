@@ -214,6 +214,12 @@
   color: #f2f7ff;
 }
 
+.portal-entry .main-nav a[href="#track"],
+.portal-entry .footer-links a[href="#submit"],
+.portal-entry .footer-links a[href="#track"] {
+  display: none;
+}
+
 .entry-art {
   width: min(100%, 500px);
   height: 190px;
