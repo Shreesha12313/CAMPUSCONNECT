@@ -129,7 +129,7 @@
 
     <section class="track-section" id="track">
       <div class="track-decoration">CC<span>.</span></div>
-      <div class="track-heading"><span class="eyebrow">ALREADY SUBMITTED A REPORT?</span><h2>Check on your <span>concern.</span></h2><p>Enter the complaint ID and private tracking code you saved when you submitted your report.</p></div>
+      <div class="track-heading"><span class="eyebrow">STEP 2 OF 3 · TRACK YOUR REPORT</span><h2>Check on your <span>concern.</span></h2><p>Enter the complaint ID and private tracking code you saved when you submitted your report. After checking, review staff updates below.</p></div>
       <form class="track-form" id="track-form">
         <label>Complaint ID<input name="complaintId" placeholder="e.g. CC-4F8A21C9D012" required maxlength="20" autocomplete="off"></label>
         <label>Private tracking code<input name="trackingCode" placeholder="Your one-time private code" required maxlength="100" autocomplete="off"></label>
@@ -141,7 +141,7 @@
     <section class="report-section" id="report-form-section">
       <div class="report-aside"><span class="eyebrow">SPEAK UP, SAFELY</span><h2>Let's make<br>it <span>better.</span></h2><p>Share enough detail for your campus to investigate. Never include your name, contact details, student ID, or anything else that identifies you.</p><div class="privacy-box"><span>✦</span><div><b>Designed for privacy</b><small>Reports are stored without a link to student accounts. Your private tracking code is never shown to administrators.</small></div></div></div>
       <form class="complaint-form" id="complaint-form">
-        <div class="form-header"><span>NEW REPORT</span><span class="form-required">* Required</span></div>
+        <div class="form-header"><span>STEP 1 OF 3 · SUBMIT YOUR CONCERN</span><span class="form-required">* Required</span></div>
         <label>What is this about? <span>*</span><select name="category" required><option value="" disabled selected>Select a category</option><option value="INFRASTRUCTURE">Infrastructure</option><option value="CLEANLINESS">Cleanliness</option><option value="HARASSMENT">Harassment</option><option value="ACADEMIC">Academic</option><option value="OTHER">Other</option></select></label>
         <label>Where did it happen? <span>*</span><input name="location" placeholder="Building, room, or campus area" maxlength="180" required></label>
         <label>Tell us what happened <span>*</span><textarea name="description" placeholder="Share the details that will help the campus understand and address the issue. Please do not include personal or identifying information." minlength="10" maxlength="5000" rows="5" required></textarea><small class="field-hint">At least 10 characters. Avoid names and identifying details.</small></label>
@@ -149,6 +149,7 @@
         <button class="button button-primary form-submit" type="submit">Submit anonymously <span>→</span></button>
         <p class="form-privacy">Your report is not associated with a student account.</p>
         <div class="form-message" aria-live="polite"></div>
+        <button class="button button-outline hidden" id="track-submitted-report" type="button">Continue to tracking <span>→</span></button>
       </form>
     </section>
 

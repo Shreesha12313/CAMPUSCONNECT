@@ -174,10 +174,14 @@ async function submitComplaint(event) {
   const values = Object.fromEntries(new FormData(form));
   const button = form.querySelector('.form-submit');
   button.disabled = true;
+  $('#track-submitted-report').classList.add('hidden');
   showFormMessage(form, '');
   try {
     const result = await api('/api/complaints', { method: 'POST', body: JSON.stringify(values) });
     showFormMessage(form, `Report submitted. Complaint ID: ${result.complaintId}. Private tracking code: ${result.trackingCode}. Save both now; the tracking code cannot be shown again.`, true);
+    $('#track-form [name="complaintId"]').value = result.complaintId;
+    $('#track-form [name="trackingCode"]').value = result.trackingCode;
+    $('#track-submitted-report').classList.remove('hidden');
     form.reset();
     form.querySelector('.form-message').scrollIntoView({ behavior: 'smooth', block: 'center' });
     showToast('Your report was submitted anonymously.');
@@ -197,7 +201,12 @@ async function trackComplaint(event) {
   try {
     const result = await api('/api/complaints/track', { method: 'POST', body: JSON.stringify(values) });
     const history = result.history.map((item) => `<article class="history-chip"><div><b>${escapeHtml(item.status.replaceAll('_', ' '))}</b><time>${escapeHtml(formatDate(item.changedAt))}</time></div>${item.note ? `<p>${escapeHtml(item.note)}</p>` : ''}</article>`).join('');
-    output.innerHTML = `<article class="tracking-card"><div class="tracking-card-top"><h3>${escapeHtml(result.complaintId)} · ${escapeHtml(titleCase(result.category))}</h3><span class="status-badge ${escapeHtml(result.status)}">${escapeHtml(result.status.replaceAll('_', ' '))}</span></div><p>${escapeHtml(result.description)}<br><b>Location:</b> ${escapeHtml(result.location)} · <b>Submitted:</b> ${escapeHtml(formatDate(result.submittedAt))}</p><div class="history-list">${history}</div></article>`;
+    const hasStaffNote = result.history.some((item) => item.note);
+    const updateMessage = hasStaffNote
+      ? 'Staff notes are included with their status updates.'
+      : 'No written staff notes have been added yet. Check back later with the same codes.';
+    output.innerHTML = `<article class="tracking-card"><div class="tracking-card-top"><h3>${escapeHtml(result.complaintId)} · ${escapeHtml(titleCase(result.category))}</h3><span class="status-badge ${escapeHtml(result.status)}">${escapeHtml(result.status.replaceAll('_', ' '))}</span></div><p>${escapeHtml(result.description)}<br><b>Location:</b> ${escapeHtml(result.location)} · <b>Submitted:</b> ${escapeHtml(formatDate(result.submittedAt))}</p><div class="history-list"><span class="eyebrow">STEP 3 OF 3 · STAFF UPDATES</span><p>${updateMessage}</p>${history}</div></article>`;
+    output.scrollIntoView({ behavior: 'smooth', block: 'center' });
   } catch (error) {
     output.innerHTML = `<p class="admin-message">${escapeHtml(error.message)}</p>`;
   }
@@ -313,6 +322,10 @@ document.addEventListener('click', (event) => {
 $('#auth-form').addEventListener('submit', handleAuth);
 $('#complaint-form').addEventListener('submit', submitComplaint);
 $('#track-form').addEventListener('submit', trackComplaint);
+$('#track-submitted-report').addEventListener('click', () => {
+  showPublicSection('track');
+  $('#track-form').requestSubmit();
+});
 $('#complaint-table').addEventListener('click', updateStatus);
 $('#apply-filters').addEventListener('click', () => {
   adminPage = 0;

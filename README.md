@@ -104,10 +104,11 @@ The production profile requires all database connection variables and does not c
 - **Administrator:** `campus-admin` / `CampusAdmin123!`
 
 1. Submit a report on the home page. Category, location, and a description of at least 10 characters are required. No account is needed.
-2. Copy the complaint ID and private tracking code shown after submission. The private code is never displayed again.
-3. Enter both values in **Check on your concern** to view the current status and its history. The tracking code is sent in a POST body rather than a URL.
-4. Register an optional student account from **Student access**, or sign in with the administrator account configured above. The student workspace links to anonymous reporting and private complaint tracking.
-5. The administrator workspace shows status totals and reports. Change a report's status and optionally add a public-facing progress or solution note; the reporter can view it with their private tracking credentials.
+2. Save the complaint ID and one-time private tracking code shown after submission.
+3. Select **Continue to tracking** to open the tracker with both values filled in, or enter them manually under **Check on your concern**. The tracking code is sent in a POST body rather than a URL.
+4. Review the current status and status history. Staff notes appear with the updates; if none have been posted yet, check back later with the same codes.
+5. Register an optional student account from **Student access**, or sign in with the administrator account configured above. The student workspace links to anonymous reporting and private complaint tracking.
+6. The administrator workspace shows status totals and reports. Change a report's status and optionally add a public-facing progress or solution note; the reporter can view it with their private tracking credentials.
 
 Categories are `INFRASTRUCTURE`, `CLEANLINESS`, `HARASSMENT`, `ACADEMIC`, and `OTHER`. Current selectable statuses are `PENDING`, `IN_PROGRESS`, `SOLVED`, and `REJECTED`. Existing `RESOLVED` records remain readable for compatibility but are not offered as a new status.
 
