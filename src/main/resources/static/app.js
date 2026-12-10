@@ -133,6 +133,17 @@ function showDashboard(user) {
   dashboard.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+function showPublicSection(sectionId) {
+  const section = document.getElementById(sectionId);
+  if (!section || !$('#public-site').contains(section)) return;
+  document.body.classList.remove('portal-entry');
+  $('#entry-screen').classList.add('hidden');
+  $('#public-site').classList.remove('hidden');
+  $('#admin-dashboard').classList.add('hidden');
+  $('#student-dashboard').classList.add('hidden');
+  section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 async function checkExistingSession() {
   try {
     const user = await api('/api/auth/me');
@@ -280,12 +291,23 @@ document.addEventListener('click', (event) => {
   if (switchButton) setAuthMode(switchButton.dataset.switchAuth);
   if (event.target.closest('.dialog-close')) $('#auth-dialog').close();
   if (event.target.closest('[data-show-entry]')) {
+    $('#admin-dashboard').classList.add('hidden');
+    $('#student-dashboard').classList.add('hidden');
     $('#entry-screen').classList.remove('hidden');
     $('#public-site').classList.add('hidden');
+    document.body.classList.add('portal-entry');
     $('#entry-screen').scrollIntoView({ behavior: 'smooth' });
   }
   if (event.target.closest('[data-logout]')) logout();
   if (event.target.closest('[data-scroll-form]')) $('#report-form-section').scrollIntoView({ behavior: 'smooth' });
+  const publicLink = event.target.closest('a[href^="#"]');
+  if (publicLink) {
+    const section = document.getElementById(publicLink.hash.slice(1));
+    if (section && $('#public-site').contains(section)) {
+      event.preventDefault();
+      showPublicSection(section.id);
+    }
+  }
 });
 
 $('#auth-form').addEventListener('submit', handleAuth);
