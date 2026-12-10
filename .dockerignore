@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vscode
+**/target
+**/out
+**/*.mv.db
+**/*.trace.db
+**/complaints.dat
+.env
+.env.*
+CampusConnect-Console
+CampusConnect-Web

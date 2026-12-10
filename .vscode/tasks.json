@@ -1,0 +1,104 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "CampusConnect: run Spring Boot",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run updated Spring Boot",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run solved-status update",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run dashboard fix",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run Solved migration",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run final status migration",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run status column migration",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run enum conversion",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CampusConnect: run final status rebuild",
+			"type": "shell",
+			"command": "C:\\Users\\SHREESHA\\OneDrive\\Desktop\\CampusConnect\\mvnw.cmd",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

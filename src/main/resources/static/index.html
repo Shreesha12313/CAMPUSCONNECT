@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <meta name="description" content="A safe, anonymous way to improve your campus. Submit concerns and privately track every update.">
+  <title>CampusConnect — Your voice, your campus</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/portal.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="portal-entry">
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CampusConnect home"><span class="brand-mark">C</span><span>Campus<span class="brand-light">Connect</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a><a href="#features">Why CampusConnect</a><a href="#track">Track a report</a>
+      <button class="button button-outline button-small" data-show-entry>Sign in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="entry-screen" id="entry-screen">
+      <div class="entry-copy">
+        <span class="eyebrow entry-eyebrow"><span class="eyebrow-dot"></span> CAMPUSCONNECT PORTALS</span>
+        <h1>Choose how you<br><span>connect.</span></h1>
+        <p>Sign in for a student workspace or an administrator dashboard. Anonymous complaint submission and tracking remain available without an account.</p>
+        <div class="entry-actions">
+          <button class="button button-primary" data-open-auth="login" data-auth-role="STUDENT">Student sign in <span>→</span></button>
+          <button class="button button-outline" data-open-auth="login" data-auth-role="ADMIN">Administrator sign in <span>→</span></button>
+        </div>
+        <div class="entry-art" aria-hidden="true">
+          <svg viewBox="0 0 760 500" role="presentation" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="campus-network" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#4c91da"/>
+                <stop offset="1" stop-color="#57bda5"/>
+              </linearGradient>
+            </defs>
+            <circle cx="420" cy="248" r="205" fill="#d9ecff" opacity=".8"/>
+            <circle cx="420" cy="248" r="168" fill="none" stroke="url(#campus-network)" stroke-width="2" stroke-dasharray="5 12"/>
+            <path d="M75 366h620M110 389h545" stroke="#8ab4dc" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+            <path d="M122 177v-54h74v54m-59-38h12m15 0h12m-39 21h12m15 0h12M572 170V96h68v74m-52-54h11m13 0h11m-35 22h11m13 0h11" fill="none" stroke="#75a6d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+            <path d="M92 256h48v-30h42m432 0h66v35h30M197 105h38v-30h45m281 12h45v40h43" fill="none" stroke="#4c91da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+            <circle cx="92" cy="256" r="7" fill="#4c91da"/><circle cx="656" cy="226" r="7" fill="#57bda5"/>
+            <g fill="#fff" stroke="url(#campus-network)" stroke-width="4">
+              <circle cx="302" cy="98" r="13"/><circle cx="493" cy="79" r="10"/><circle cx="658" cy="338" r="12"/>
+            </g>
+            <path d="M288 303l7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2z" fill="#f6c76d"/>
+            <path d="M630 115l5 11 12 1-9 8 3 12-11-6-10 6 3-12-9-8 12-1z" fill="#f6c76d"/>
+          </svg>
+        </div>
+      </div>
+      <div class="entry-portals" aria-label="Available CampusConnect portals">
+        <article class="entry-card entry-card-student">
+          <span class="entry-card-tag">STUDENT PORTAL</span>
+          <div class="entry-card-icon">◎</div>
+          <h2>Speak up safely</h2>
+          <p>Use a student account to access your workspace, submit concerns, and track private reports.</p>
+          <ul><li>Optional account</li><li>Anonymous reporting</li><li>Private tracking</li></ul>
+        </article>
+        <article class="entry-card entry-card-admin">
+          <span class="entry-card-tag">ADMINISTRATION</span>
+          <div class="entry-card-icon">▦</div>
+          <h2>Manage campus action</h2>
+          <p>Review reports, monitor totals, and add visible progress or resolution updates.</p>
+          <ul><li>Status dashboard</li><li>Complaint filters</li><li>Public staff updates</li></ul>
+        </article>
+      </div>
+    </section>
+    <div id="public-site" class="hidden">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A better campus starts with being heard</div>
+        <h1>Your Voice.<br>Your Campus.<br><span>Your Change.</span></h1>
+        <p class="hero-lede">A safe, simple way to speak up about campus concerns. Share what needs attention anonymously, then follow progress with your private tracking code.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#submit">Share a concern <span aria-hidden="true">→</span></a><a class="text-link" href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a></div>
+        <div class="trust-note"><span class="trust-icon">✓</span> No name or student ID on your report</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of the campus feedback dashboard">
+        <div class="art-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-note note-top"><span class="note-icon blue">✦</span><span><b>Your voice matters</b><small>Feedback, without fear</small></span></div>
+        <div class="dashboard-card">
+          <div class="dash-top"><div><small>CAMPUS PULSE</small><h3>Making room for change</h3></div><span class="live-pill"><i></i> LIVE</span></div>
+          <div class="campus-illustration"><div class="sun"></div><div class="hill hill-back"></div><div class="building"><div class="building-roof"></div><div class="building-front"><i></i><i></i><i></i><i></i><b></b></div></div><div class="tree tree-left"></div><div class="tree tree-right"></div><div class="hill hill-front"></div></div>
+          <div class="dash-bottom"><div><span class="metric-number">Your campus</span><small>listens when you speak</small></div><div class="pulse-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="floating-note note-bottom"><span class="note-icon green">✓</span><span><b>Private by design</b><small>Track updates securely</small></span></div>
+        <span class="sparkle sparkle-a">✳</span><span class="sparkle sparkle-b">✳</span>
+      </div>
+      <div class="hero-bottom"><span>BUILT FOR STUDENTS. DESIGNED FOR CHANGE.</span><span class="hero-bottom-line"></span><span>ONE CAMPUS, BETTER TOGETHER</span></div>
+    </section>
+
+    <section class="section section-features" id="features">
+      <div class="section-heading"><span class="eyebrow">A BETTER WAY TO BE HEARD</span><h2>Small signals.<br><span>Meaningful change.</span></h2><p>CampusConnect turns everyday campus concerns into clear, actionable progress — while keeping your identity out of the picture.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon icon-blue">◉</div><h3>Truly anonymous reports</h3><p>Your complaint is not connected to your student account. Share what happened without adding personal details.</p><span class="feature-number">01</span></article>
+        <article class="feature-card"><div class="feature-icon icon-violet">⌁</div><h3>Private progress tracking</h3><p>A one-time tracking code lets you check status and history. Only you can access that private update.</p><span class="feature-number">02</span></article>
+        <article class="feature-card"><div class="feature-icon icon-green">↗</div><h3>Visible campus action</h3><p>Reports reach administrators in one organized place, where progress is recorded from pending to resolved.</p><span class="feature-number">03</span></article>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="how-intro"><span class="eyebrow">STRAIGHTFORWARD BY DESIGN</span><h2>From concern<br>to <span>change.</span></h2><p>No complicated process. Just a few simple steps to make sure your voice gets where it needs to go.</p><a class="button button-dark" href="#submit">Submit a report <span>→</span></a></div>
+      <div class="steps">
+        <article class="step"><div class="step-index">01</div><div class="step-content"><h3>Tell us what needs attention</h3><p>Choose a category, describe the issue, and share where it happened. Leave out identifying details for stronger privacy.</p></div><span class="step-symbol">✎</span></article>
+        <article class="step"><div class="step-index">02</div><div class="step-content"><h3>Save your private codes</h3><p>We create a complaint ID and a secret tracking code. Save both — your tracking code is shown only once.</p></div><span class="step-symbol">⌑</span></article>
+        <article class="step"><div class="step-index">03</div><div class="step-content"><h3>Follow the progress</h3><p>Use your two codes to privately check the latest status and each update along the way.</p></div><span class="step-symbol">↗</span></article>
+      </div>
+    </section>
+
+    <section class="action-section" id="submit">
+      <div class="action-copy"><span class="eyebrow eyebrow-light">YOUR CAMPUS IS LISTENING</span><h2>Make the change<br>you want to see.</h2><p>It starts with one honest report. Share a concern safely and help make campus life better for everyone.</p><button class="button button-white" data-scroll-form>Submit a concern <span>→</span></button></div>
+      <div class="action-stamp"><span>YOUR</span><b>VOICE</b><span>MATTERS</span><i>✳</i></div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="section-heading compact-heading"><span class="eyebrow">YOUR PRIVATE WORKSPACE</span><h2>Stay in the <span>loop.</span></h2><p>Sign in to your student account or administrator workspace. Complaint records are never linked to student accounts.</p></div>
+      <div class="workspace-cards">
+        <article class="workspace-card"><div class="workspace-card-top"><span class="feature-icon icon-blue">◎</span><span class="card-tag">STUDENT ACCESS</span></div><h3>Your campus, your voice.</h3><p>Create an optional account to explore the student workspace. Reporting does not require an account.</p><div class="card-actions"><button class="text-link" data-open-auth="register">Create account <span>→</span></button><button class="text-link muted-link" data-open-auth="login">Sign in</button></div></article>
+        <article class="workspace-card admin-card"><div class="workspace-card-top"><span class="feature-icon icon-violet">▦</span><span class="card-tag">CAMPUS ADMIN</span></div><h3>Turn feedback into action.</h3><p>Authorized campus staff can review reports, update progress, and see campus-wide trends.</p><div class="card-actions"><button class="text-link" data-open-auth="login">Administrator sign in <span>→</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="track-section" id="track">
+      <div class="track-decoration">CC<span>.</span></div>
+      <div class="track-heading"><span class="eyebrow">ALREADY SUBMITTED A REPORT?</span><h2>Check on your <span>concern.</span></h2><p>Enter the complaint ID and private tracking code you saved when you submitted your report.</p></div>
+      <form class="track-form" id="track-form">
+        <label>Complaint ID<input name="complaintId" placeholder="e.g. CC-4F8A21C9D012" required maxlength="20" autocomplete="off"></label>
+        <label>Private tracking code<input name="trackingCode" placeholder="Your one-time private code" required maxlength="100" autocomplete="off"></label>
+        <button class="button button-primary" type="submit">Track my report <span>→</span></button>
+      </form>
+      <div id="tracking-result" class="tracking-result" aria-live="polite"></div>
+    </section>
+
+    <section class="report-section" id="report-form-section">
+      <div class="report-aside"><span class="eyebrow">SPEAK UP, SAFELY</span><h2>Let's make<br>it <span>better.</span></h2><p>Share enough detail for your campus to investigate. Never include your name, contact details, student ID, or anything else that identifies you.</p><div class="privacy-box"><span>✦</span><div><b>Designed for privacy</b><small>Reports are stored without a link to student accounts. Your private tracking code is never shown to administrators.</small></div></div></div>
+      <form class="complaint-form" id="complaint-form">
+        <div class="form-header"><span>NEW REPORT</span><span class="form-required">* Required</span></div>
+        <label>What is this about? <span>*</span><select name="category" required><option value="" disabled selected>Select a category</option><option value="INFRASTRUCTURE">Infrastructure</option><option value="CLEANLINESS">Cleanliness</option><option value="HARASSMENT">Harassment</option><option value="ACADEMIC">Academic</option><option value="OTHER">Other</option></select></label>
+        <label>Where did it happen? <span>*</span><input name="location" placeholder="Building, room, or campus area" maxlength="180" required></label>
+        <label>Tell us what happened <span>*</span><textarea name="description" placeholder="Share the details that will help the campus understand and address the issue. Please do not include personal or identifying information." minlength="10" maxlength="5000" rows="5" required></textarea><small class="field-hint">At least 10 characters. Avoid names and identifying details.</small></label>
+        <label class="checkbox-label"><input type="checkbox" required><span>I understand my report is anonymous, but I should not include personal details in its description.</span></label>
+        <button class="button button-primary form-submit" type="submit">Submit anonymously <span>→</span></button>
+        <p class="form-privacy">Your report is not associated with a student account.</p>
+        <div class="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+
+    </div>
+    <section class="admin-section hidden" id="admin-dashboard">
+      <div class="admin-top"><div><span class="eyebrow">CAMPUS ADMINISTRATION</span><h2>Campus overview</h2></div><button class="button button-outline" data-logout>Sign out</button></div>
+      <div class="stats-grid" id="stats-grid"></div>
+      <div class="admin-panel"><div class="panel-heading"><div><span class="eyebrow">CAMPUS PULSE</span><h3>Reports at a glance</h3></div><div class="chart-legend"><span><i class="legend-pending"></i>Pending</span><span><i class="legend-progress"></i>In progress</span><span><i class="legend-solved"></i>Solved</span></div></div><div id="stats-chart" class="stats-chart"></div></div>
+      <div class="admin-panel"><div class="panel-heading"><div><span class="eyebrow">INCOMING FEEDBACK</span><h3>Complaint reports</h3></div><span id="complaint-total" class="complaint-total"></span></div>
+        <div class="filters"><label class="search-field"><span>⌕</span><input id="admin-search" placeholder="Search complaint ID" aria-label="Search complaint ID"></label><select id="filter-category" aria-label="Filter by category"><option value="">All categories</option><option value="INFRASTRUCTURE">Infrastructure</option><option value="CLEANLINESS">Cleanliness</option><option value="HARASSMENT">Harassment</option><option value="ACADEMIC">Academic</option><option value="OTHER">Other</option></select><select id="filter-status" aria-label="Filter by status"><option value="">All statuses</option><option value="PENDING">Pending</option><option value="IN_PROGRESS">In progress</option><option value="SOLVED">Solved</option><option value="REJECTED">Rejected</option></select><button class="button button-outline button-small" id="apply-filters">Apply filters</button></div>
+        <div class="table-wrap"><table><thead><tr><th>Report</th><th>Category</th><th>Location & details</th><th>Submitted</th><th>Status</th></tr></thead><tbody id="complaint-table"></tbody></table></div><div class="pagination-controls"><span id="pagination-summary"></span><div><button class="button button-outline button-small" id="previous-page">Previous</button><button class="button button-outline button-small" id="next-page">Next</button></div></div><p id="admin-message" class="admin-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="student-section hidden" id="student-dashboard" aria-labelledby="student-dashboard-title">
+      <div class="student-welcome">
+        <div><span class="eyebrow">STUDENT WORKSPACE</span><h2 id="student-dashboard-title">Welcome back, <span id="student-username"></span>.</h2><p>Your account is separate from anonymous complaint records.</p></div>
+        <button class="button button-outline" data-logout>Sign out</button>
+      </div>
+      <div class="student-actions">
+        <article class="student-action-card">
+          <span class="student-action-number">01</span><span class="feature-icon icon-blue">✎</span>
+          <h3>Submit a complaint</h3><p>Report a campus concern anonymously. You do not need to include account details.</p>
+          <a class="text-link" href="#report-form-section">Open report form <span>→</span></a>
+        </article>
+        <article class="student-action-card">
+          <span class="student-action-number">02</span><span class="feature-icon icon-violet">⌕</span>
+          <h3>Track a complaint</h3><p>Use your complaint ID and private tracking code to check its current status.</p>
+          <a class="text-link" href="#track">Track a report <span>→</span></a>
+        </article>
+        <article class="student-action-card">
+          <span class="student-action-number">03</span><span class="feature-icon icon-green">↗</span>
+          <h3>View staff updates</h3><p>Read status changes and any solution or progress note shared by campus staff.</p>
+          <a class="text-link" href="#track">View updates <span>→</span></a>
+        </article>
+      </div>
+      <p class="student-privacy-note"><strong>Privacy reminder</strong> Your reports are not linked to this account. Keep your complaint ID and private tracking code; they are required to view updates, and the code is shown only once.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">C</span><span>Campus<span class="brand-light">Connect</span></span></a><p>A more open, responsive campus begins with a voice that's heard.</p><div class="footer-links"><a href="#how-it-works">How it works</a><a href="#features">Our approach</a><a href="#submit">Submit a report</a><a href="#track">Track a report</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> CampusConnect · A campus innovation project</span><span>Privacy matters. Your voice matters.</span></div></footer>
+
+  <dialog class="auth-dialog" id="auth-dialog">
+    <button class="dialog-close" aria-label="Close dialog">×</button><div class="dialog-brand"><span class="brand-mark">C</span></div><span class="eyebrow" id="auth-eyebrow">WELCOME BACK</span><h2 id="auth-title">Sign in to CampusConnect</h2><p id="auth-copy">Access your workspace. You do not need an account to submit an anonymous report.</p>
+    <form id="auth-form"><label>Username<input name="username" minlength="3" maxlength="40" autocomplete="username" required></label><label>Password<input name="password" type="password" maxlength="72" autocomplete="current-password" required><small class="field-hint" id="password-hint">Enter your password.</small></label><button class="button button-primary form-submit" id="auth-submit" type="submit">Sign in <span>→</span></button><div class="form-message" aria-live="polite"></div></form>
+    <p class="auth-switch" id="auth-switch"></p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

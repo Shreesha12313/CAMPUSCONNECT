@@ -1,0 +1,13 @@
+target/
+**/target/
+out/
+**/out/
+
+.env
+.env.*
+!.env.example
+
+*.mv.db
+*.trace.db
+complaints.dat
+*.log
